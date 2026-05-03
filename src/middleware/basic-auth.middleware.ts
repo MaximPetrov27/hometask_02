@@ -1,7 +1,7 @@
 import type { NextFunction, Request, Response } from "express";
 
 const EXPECTED_USER = "admin";
-const EXPECTED_PASS = "admin";
+const EXPECTED_PASS = "qwerty";
 
 export function requireBasicAuth(
   req: Request,
